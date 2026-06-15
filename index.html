@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Burger Diner - あなたの運命のバーガー</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka+One&family=M+PLUS+Rounded+1c:wght@700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./style.css">
+  </head>
+  <body>
+    <div id="app">
+      <header>
+        <h1 class="diner-logo">BURGER DINER</h1>
+      </header>
+
+      <main>
+        <!-- 質問エリア -->
+        <div id="question-area" class="area active">
+          <h2 id="question-text" class="question-title"></h2>
+          <div id="options-container" class="options-grid">
+            <!-- 選択肢がJavaScriptから挿入される -->
+          </div>
+        </div>
+
+        <!-- 結果・アニメーションエリア -->
+        <div id="result-area" class="area hidden">
+          <h2 class="result-title">YOUR ORIGINAL BURGER</h2>
+          <div id="burger-stage">
+            <!-- CSSバーガーがここで構築される -->
+          </div>
+          
+          <div class="shop-search-section">
+            <button id="find-shop-btn" class="diner-btn primary">現在地から運命のお店を探す</button>
+            
+            <div id="loading-spinner" class="hidden">
+              <div class="css-burger-spinner">
+                <div class="bun-top"></div>
+                <div class="patty"></div>
+                <div class="bun-bottom"></div>
+              </div>
+              <p>Searching...</p>
+            </div>
+
+            <div id="shop-result-area" class="shop-result hidden">
+              <h3>あなたにぴったりのハンバーガー屋さん</h3>
+              <div class="shop-list-mock">
+                <div class="shop-item">
+                  <div class="shop-icon">🍔</div>
+                  <div class="shop-info">
+                    <h4>Diner 66</h4>
+                    <p>ここから約300m</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </main>
+    </div>
+    <script type="module" src="/main.js"></script>
+  </body>
+</html>
